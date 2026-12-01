@@ -1,0 +1,5 @@
+secret.key
+data.json
+node_modules/
+~$*
+PUSH-TO-GITHUB.bat
