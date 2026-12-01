@@ -1,0 +1,8 @@
+{
+  "note": "DUMMY TEST ACCOUNTS for this local homework app only. Never use these passwords anywhere else.",
+  "accounts": [
+    { "name": "Demo Student", "email": "demo@example.com", "password": "Passw0rd123", "role": "student" },
+    { "name": "Demo Teacher", "email": "teacher@example.com", "password": "Passw0rd123", "role": "teacher" },
+    { "name": "Demo Admin", "email": "admin@example.com", "password": "Passw0rd123", "role": "admin" }
+  ]
+}
